@@ -1,11 +1,5 @@
 <div align="center">
-<img src="https://user-images.githubusercontent.com/72949565/213963577-1d3fa752-1a4e-4ce4-9d67-570845f0e8e9.gif">
-<p align="center">
-Soy una persona que busca afrontar desafíos de forma creativa.
-<br> Siempre buscando la forma de adaptarme y aprender de los trabajos
-<br> que se me presentan para obtener buenos resultados en el menor tiempo posible.
-</p>
-<img src="https://media.giphy.com/media/ZvLUtG6BZkBi0/giphy.gif" width="200">
+
 <hr>
 
 <h3>🔎 Podes contactarme en:</h3>
